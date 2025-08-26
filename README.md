@@ -42,7 +42,7 @@ DotEnv pour la gestion des clés API
 1. Clone the repo:
    ```bash
    git clone https://github.com/MOKDAD2107/flutter_chatbot.git
-   cd sbr_chatbot
+   cd flutter_chatbot
    ```
 
 2. Add your `.env` file:
